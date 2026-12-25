@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Feix de llum del focus -->
+    <path
+        android:fillColor="#44FFE082"
+        android:pathData="M67,54 L94,44 L94,66 Z" />
+    <!-- Patins d'aterratge -->
+    <path
+        android:strokeColor="#CBD5E1"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:pathData="M45,63 L45,67 M58,63 L58,67 M39,67 L64,67" />
+    <!-- Cua de l'helicòpter -->
+    <path
+        android:fillColor="#D97706"
+        android:pathData="M29,51 L46,51 L46,57 L29,55 Z" />
+    <!-- Aleta i rotor de cua -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M26,46 L31,46 L30,55 L26,55 Z" />
+    <path
+        android:strokeColor="#E2E8F0"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M27,44 L27,59" />
+    <!-- Cos principal -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M43,48 C43,44 50,42 59,43 C66,44 70,48 70,54 C70,60 65,63 57,63 C48,63 43,60 43,54 Z" />
+    <!-- Franja decorativa -->
+    <path
+        android:fillColor="#DC2626"
+        android:pathData="M43,55 L69,55 L68,58 L44,58 Z" />
+    <!-- Cabina de vidre -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M56,45 C62,45 67,48 68,53 L56,53 Z" />
+    <!-- Reflex de cabina -->
+    <path
+        android:fillColor="#BAE6FD"
+        android:pathData="M58,46.5 C61,46.5 64,48 65,50 L58,50 Z" />
+    <!-- Eix i rotor principal -->
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M52,39 L56,39 L56,44 L52,44 Z" />
+    <path
+        android:strokeColor="#F8FAFC"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:pathData="M28,39 L80,39" />
+</vector>

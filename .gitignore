@@ -1,0 +1,38 @@
+# Gradle
+.gradle/
+build/
+app/build/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+captures/
+.externalNativeBuild/
+.cxx/
+.kotlin/
+
+# Configuració local
+local.properties
+
+# Artefactes compilats
+*.ap_
+*.aab
+*.dex
+*.class
+*.apk
+!releases/*.apk
+*.jks
+*.keystore
+
+# Logs i fitxers temporals
+*.log
+hs_err_pid*
+
+# Sistema operatiu
+.DS_Store
+Thumbs.db

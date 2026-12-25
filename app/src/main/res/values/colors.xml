@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cave_bg_dark">#FF0D1421</color>
+    <color name="cave_accent_amber">#FFFFB300</color>
+    <color name="cave_fuel_red">#FFE53935</color>
+</resources>
