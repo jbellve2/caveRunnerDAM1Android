@@ -32,11 +32,11 @@ Col·loca les captures de pantalla dins de la carpeta `images/` amb els noms seg
 
 ### Pantalla principal d'inici
 
-![Pantalla principal d'inici](images/inici.png)
+![Pantalla principal d'inici](images/01-menu.png)
 
 ### Pantalla de joc
 
-![Pantalla de joc](images/joc.png)
+![Pantalla de joc](images/02-joc.png)
 
 ## Controls
 
